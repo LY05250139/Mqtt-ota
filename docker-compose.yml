@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  ota-controller:
+    build: .
+    image: ota-controller:latest
+    container_name: ota-controller
+    restart: unless-stopped
+    user: root
+    command: ["python", "mqtt_update_controller.py"]
+
+    # 数据持久化
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+
+    # 环境变量
+    environment:
+      # 持久化文件路径
+      - RECORD_FILE=/app/data/sent_devices.json
+      - UPDATE_RECORD_FILE=/app/data/update_sent_devices.json
+      - LOG_FILE=/app/logs/mqtt_controller.log
+      - LOG_LEVEL=INFO
+      # MQTT 服务器配置（如需修改取消注释）
+      # - MQTT_BROKER_HOST=mqtt.omnivoltaic.com
+      # - MQTT_BROKER_PORT=1883
+      # - MQTT_USERNAME=Admin
+      # - MQTT_PASSWORD=7xzUV@MT
+      # 订阅目标设备前缀（逗号分隔，如需修改取消注释）
+      # - DEVICE_PREFIXES=B072452510,B0721H2509,B072302510,B0721H2603,B072452604,B072452603,B072452601
+      - TZ=Asia/Shanghai
+
+    # 日志配置
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"

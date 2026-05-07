@@ -1,0 +1,9 @@
+{
+  "sent_devices": [],
+  "last_updated": "2025-10-15 10:35:28",
+  "total_count": 0,
+  "sorted_by": "device_id_suffix",
+  "description": "按设备ID末尾编号排序的设备列表",
+  "cleared_at": "2025-10-15 10:35:28",
+  "cleared_by": "device_manager_tool"
+}

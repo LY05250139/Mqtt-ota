@@ -1,0 +1,30 @@
+# Git
+.git/
+.gitignore
+
+# IDE / Agent
+.qoder/
+.vscode/
+.idea/
+
+# 文档
+*.md
+
+# 日志和数据文件（容器运行时会通过 Volume 挂载）
+*.log
+*.log.*
+sent_devices.json
+update_sent_devices.json
+missing_*.txt
+batch_statistics_*.txt
+
+# Docker 自身
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/

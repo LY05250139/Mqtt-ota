@@ -1,0 +1,9 @@
+{
+  "sent_devices": [
+    "B0721H25090096"
+  ],
+  "last_updated": "2025-10-15 14:14:47",
+  "total_count": 1,
+  "sorted_by": "device_id_suffix",
+  "description": "按设备ID末尾编号排序的设备列表"
+}

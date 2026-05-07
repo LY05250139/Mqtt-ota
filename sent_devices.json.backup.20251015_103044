@@ -1,0 +1,17 @@
+{
+  "sent_devices": [
+    "TXEX25101400012",
+    "TXEX25101400023",
+    "TXEX25101400042",
+    "TXEX25101400044",
+    "TXEX25101400045",
+    "TXEX25101400046",
+    "TXEX25101400048",
+    "TXEX25101400078",
+    "TXEX25101400091"
+  ],
+  "last_updated": "2025-10-15 10:30:30",
+  "total_count": 9,
+  "sorted_by": "device_id_suffix",
+  "description": "按设备ID末尾编号排序的设备列表"
+}
